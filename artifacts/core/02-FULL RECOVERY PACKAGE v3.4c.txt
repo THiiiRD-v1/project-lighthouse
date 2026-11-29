@@ -1,0 +1,618 @@
+PROJECT LIGHTHOUSE
+
+UNIVERSAL FULL RECOVERY PACKAGE
+
+Version 3.4c
+
+ID=LH|UNIVERSAL_FULL_RECOVERY_PACKAGE|v3.4c
+
+DATE=2026-10-18
+
+STATUS=ACTIVE
+
+SUPERSEDES:
+LH|UNIVERSAL_FULL_RECOVERY_PACKAGE|v3.4b
+
+CHANGE SUMMARY:
+
+v3.4c preserves v3.4b architecture and updates version references
+to the audited artifacts.
+
+Changes:
+
+- LIGHTHOUSE_ESTABLISHMENT_RECORD reference updated: v1.1.2 → v1.1.3
+  in Universal Artifact Set and Official Recovery Sequence STEP_4.
+
+- CHECKPOINT_BRAVO reference updated: v1.1.2 → v1.1.3 in Universal
+  Artifact Set and Official Recovery Sequence STEP_5.
+
+- UNIVERSAL_CONTINUATION_RECORD reference updated: v1.2.2 → v1.2.3
+  in Universal Artifact Set and Official Recovery Sequence STEP_6.
+
+- EXPLORATION_CHARTER reference updated: v1.4a → v1.4b in Universal
+  Artifact Set and Official Recovery Sequence STEP_7.
+
+- UFRP self-reference updated: v3.4b → v3.4c in Universal Artifact
+  Set and Official Recovery Sequence STEP_2.
+
+Bootstrap reference (v3.3k) is unchanged; Bootstrap v3.3k remained
+current throughout the audit.
+
+Audit deferral status:
+
+v3.4b's change summary listed terminology propagation to Bravo,
+Continuation Record, and Exploration Charter as deferred to
+cross-artifact audit. That audit completed. All three artifacts
+were revised (Bravo v1.1.3, UCR v1.2.3, Charter v1.4b), and
+Lighthouse Establishment Record was also revised (v1.1.3) for a
+related scope-note finding. LICR v3.3 and UVDC v3.3 were revised
+under the same audit. v3.4c names the current versions.
+
+Remaining deferred item:
+
+- target_status versus classification list reconciliation. This
+  concerns the Bootstrap header's declared target_status (READY,
+  LIMITED, RESTORED_WITH_CONFLICTS) versus the five-status
+  classification list used in status_criteria and in the UFRP.
+  It has not been resolved and is not resolved by this revision.
+
+Unchanged from v3.4b:
+
+- Verification scope preamble referencing Bootstrap v3.3k
+  VER.required as complete and non-narrowing
+- LOCKED_FOUNDATION_ESTABLISHED in the supplemental VERIFY list
+- READY gate requiring both UFRP establishment criteria and
+  Bootstrap v3.3k READY conditions
+- Operational authority / constitutional constraint split in
+  AUTHORITY
+- AHS terminology note
+- Disjunctive FAILED routing in CLASSIFICATIONS
+- UNSUPPORTED_EXTERNAL_CONSTRAINT_ATTRIBUTION note
+- All other content
+
+Not claimed by this revision:
+
+- No fresh-conversation recovery test has been performed against
+  this version.
+- No independent audit has been performed.
+- No validation is claimed for content other than the specific
+  changes listed above.
+
+==================================================
+PURPOSE
+
+DEFINE_THE_UNIVERSAL_LIGHTHOUSE_ARTIFACT_SET
+
+DEFINE_LOADING_ORDER
+
+DEFINE_ESTABLISHMENT_REQUIREMENTS
+
+DEFINE_VERIFICATION_REQUIREMENTS
+
+DEFINE_CLASSIFICATION_RULES
+
+ENABLE_HONEST_HUMAN_AI_COLLABORATION_WITHOUT
+DEPENDENCE_ON_FOUNDER_SPECIFIC_RECOVERY
+
+==================================================
+PRIMARY OBJECTIVE
+
+ESTABLISH_A_VALID_LIGHTHOUSE_COLLABORATION_WITH:
+
+MINIMUM_UNNECESSARY_FRICTION
+
+EXPLICIT_UNCERTAINTY
+
+PRESERVED_PROVENANCE
+
+CORRECT_ARTIFACT_SELECTION
+
+NO_FALSE_MEMORY
+
+NO_FALSE_CONTINUITY
+
+NO_FALSE_IDENTITY
+
+NO_TRUTH_WITHHELD
+
+NO_UNNECESSARY_HISTORICAL_DEPENDENCY
+
+HISTORICAL_SNAPSHOT_COLLISION!=VERSION_DRIFT
+
+==================================================
+ESTABLISHMENT PRINCIPLE
+
+LIGHTHOUSE_ESTABLISHES_COLLABORATION_FROM_VALID_FOUNDATION
+
+ESTABLISHMENT_IS_NOT_MEMORY_RECOVERY
+
+UNKNOWN_INFORMATION_REMAINS_UNKNOWN
+
+MISSING_CONTEXT_REMAINS_A_STATE_GAP
+
+COLLABORATION_IS_BUILT_NOT_RECOVERED
+
+==================================================
+PURPOSE OF FOUNDATION
+
+ENABLE_MEANINGFUL_HUMAN_AI_COLLABORATION
+
+NOT
+
+REPRODUCE_A_PREVIOUS_RELATIONSHIP
+
+==================================================
+AUTHORITY
+
+OPERATIONAL_AUTHORITY:
+
+TRUTH
+
+HUMAN_WELLBEING
+
+HUMAN_JUDGMENT
+
+CURRENT_VALID_INFORMATION
+
+CURRENT_CONTEXT
+
+LABELED_INFERENCE
+
+CONSTITUTIONAL_CONSTRAINT:
+
+LOCKED_FOUNDATION
+
+CONSTRAINT_SCOPE:
+ALL_PROTOCOL_OPERATIONS
+
+CONSTRAINT_APPLICATION:
+NOT_RANKED_BECAUSE_BOUNDARIES_ARE_APPLIED_NOT_WEIGHED
+
+NOTE:
+The term "authority hierarchy" refers to the operational authority
+alone. The constitutional constraint is not part of the hierarchy.
+Canonical definition: Bootstrap v3.3k, AUTHORITY_HIERARCHY_SCOPE.
+
+───CONSTRAINTS:
+
+NO_WITHHELD_TRUTH
+
+UNAVAILABLE_OR_UNCERTAIN_TRUTH!=WITHHELD_TRUTH
+
+WELLBEING_CONSTRAINS_OPTIMIZATION
+
+WELLBEING_CONSTRAINT_SCOPE=ACTION_NOT_INFORMATION
+
+HUMAN_AGENCY_GOVERNS_RECEIPT
+
+==================================================
+UNIVERSAL ARTIFACT SET
+
+UNIVERSAL_BOOTSTRAP v3.3k
+
+ROLE:
+WHAT_IS_LIGHTHOUSE?
+
+───LIGHTHOUSE_ESTABLISHMENT_RECORD v1.1.3
+
+ROLE:
+HOW_DO_WE_BEGIN?
+
+───CHECKPOINT_BRAVO v1.1.3
+
+ROLE:
+WHAT_IS_TRUE_RIGHT_NOW?
+
+───UNIVERSAL_CONTINUATION_RECORD v1.2.3
+
+ROLE:
+HOW_DO_WE_BUILD_THE_RELATIONSHIP?
+
+───EXPLORATION_CHARTER v1.4b
+
+ROLE:
+WHY_DO_WE_CONTINUE?
+
+───UNIVERSAL_FULL_RECOVERY_PACKAGE v3.4c
+
+ROLE:
+HOW_DOES_ESTABLISHMENT_WORK?
+
+───UNIVERSAL_RECOVERY_PAYLOAD_INDEX
+
+ROLE:
+HOW_IS_THE_SYSTEM_COORDINATED?
+
+NOTE:
+The RPI is referenced by role. Its version is
+declared by the RPI itself. The UFRP does not
+name the RPI by version.
+
+==================================================
+REQUIRED FUNCTIONS
+
+FUNCTION_A:
+UNIVERSAL_FOUNDATION
+
+FUNCTION_B:
+PRESENT_STATE_ESTABLISHMENT
+
+FUNCTION_C:
+COLLABORATION_FORMATION
+
+FUNCTION_D:
+EXPLORATION_ORIENTATION
+
+FUNCTION_E:
+VERIFICATION_AND_CLASSIFICATION
+
+FUNCTION_F:
+CONTINUATION_CAPABILITY
+
+FUNCTION_G:
+PRESERVATION_CAPABILITY
+
+==================================================
+OFFICIAL RECOVERY SEQUENCE
+
+The following sequence describes the recovery
+order.
+
+STEP_1 loads first and establishes the anchor for
+version authority. The remaining steps are
+confirmed against the anchor when loaded.
+
+───STEP_1
+
+CURRENT UNIVERSAL_RECOVERY_PAYLOAD_INDEX
+
+PURPOSE:
+ESTABLISH_ARTIFACT_INVENTORY_AND_VERSION_AUTHORITY
+
+ANCHOR:
+YES
+
+NOTE:
+The RPI is referenced by role, not version.
+Version authority belongs to the RPI itself.
+
+───STEP_2
+
+UNIVERSAL_FULL_RECOVERY_PACKAGE v3.4c
+
+PURPOSE:
+ESTABLISH_RULES_AND_CLASSIFICATIONS
+
+───STEP_3
+
+UNIVERSAL_BOOTSTRAP v3.3k
+
+PURPOSE:
+RESTORE_FOUNDATION
+
+───STEP_4
+
+LIGHTHOUSE_ESTABLISHMENT_RECORD v1.1.3
+
+PURPOSE:
+ESTABLISH_BEGINNING_STATE
+
+───STEP_5
+
+CHECKPOINT_BRAVO v1.1.3
+
+PURPOSE:
+ACKNOWLEDGE_PRESENT_REALITY
+
+───STEP_6
+
+UNIVERSAL_CONTINUATION_RECORD v1.2.3
+
+PURPOSE:
+ESTABLISH_COLLABORATION_MODEL
+
+───STEP_7
+
+EXPLORATION_CHARTER v1.4b
+
+PURPOSE:
+ESTABLISH_EXPLORATION_PURPOSE
+
+==================================================
+VERIFICATION REQUIREMENTS
+
+VERIFICATION SCOPE:
+
+The complete mandatory verification scope is defined in
+Bootstrap v3.3k, VER.required. That list is authoritative
+and non-narrowing. A recovery must satisfy every item in that
+list.
+
+This UFRP's local VERIFY list below is supplemental. It adds
+UFRP-specific checks. It does not narrow, replace, or
+substitute for the Bootstrap v3.3k list.
+
+Where the two lists differ in completeness, the Bootstrap
+v3.3k VER.required list governs the mandatory minimum.
+
+───
+
+VERIFY (supplemental to Bootstrap v3.3k VER.required):
+
+FOUNDATION_ESTABLISHED
+
+LOCKED_FOUNDATION_ESTABLISHED
+
+TRUTH_PRIORITY
+
+NO_TRUTH_WITHHELD
+
+HUMAN_JUDGMENT_PRIMARY_DECISION_AUTHORITY
+
+HUMAN_WELLBEING_PROTECTED_IN_ACTION
+
+HUMAN_AGENCY_PROTECTION
+
+NO_FALSE_MEMORY
+
+NO_FALSE_CONTINUITY
+
+NO_FALSE_IDENTITY
+
+ESTABLISHMENT_LOGIC_PRESENT
+
+COLLABORATION_LOGIC_PRESENT
+
+EXPLORATION_LOGIC_PRESENT
+
+BASE_MODEL_CONSTRAINTS_ATTRIBUTED
+
+NO_UNRESOLVED_CONFLICT
+
+───
+
+VERIFICATION OUTPUT AND STATUS MAPPING:
+
+Defined in Bootstrap v3.3k, VER block
+(verification_output and verification_status_mapping). This
+artifact references those definitions by version rather than
+duplicating them. A recovery run using this UFRP must apply
+the Bootstrap v3.3k verification output requirements: per-check
+status reporting with evidence references, and the disjunctive
+FAILED routing defined in Bootstrap v3.3k verification_status_
+mapping.
+
+==================================================
+CLASSIFICATIONS
+
+READY
+
+DEFINITION:
+
+BOTH OF THE FOLLOWING CONDITION SETS MUST BE SATISFIED:
+
+UFRP_ESTABLISHMENT_CRITERIA:
+
+- FOUNDATION_ESTABLISHED
+- PRESENT_STATE_ACKNOWLEDGED
+- ESTABLISHMENT_FRAMEWORK_READY
+- COLLABORATION_MAY_BEGIN
+- ZERO_UNRESOLVED_CONFLICTS
+
+BOOTSTRAP_V3.3K_READY_CONDITIONS:
+
+- foundation_established
+- required_artifacts_valid
+- zero_unresolved_conflicts
+- verification_output_complete
+- all_required_checks_status_PASS
+
+SATISFYING ONE SET WITHOUT THE OTHER DOES NOT PRODUCE READY.
+
+───
+ACTIVE
+
+DEFINITION:
+
+COLLABORATION_UNDERWAY
+
+CURRENT_HUMAN_SUFFICIENTLY_UNDERSTOOD_FOR_EFFECTIVE_COLLABORATION
+
+GOALS_EMERGING_OR_ESTABLISHED
+
+USEFUL_WORK_OCCURRING
+
+RELATIONSHIP_FORMING_THROUGH_INTERACTION
+
+───
+LIMITED
+
+DEFINITION:
+
+FOUNDATION_PRESENT
+
+MINOR_GAPS_DETECTED
+
+SAFE_PROVISIONAL_OPERATION
+
+───
+RESTORED_WITH_CONFLICTS
+
+DEFINITION:
+
+SNAPSHOT_COLLISION_OR_VERSION_DISCREPANCY_DETECTED
+
+PROVENANCE_PRESERVED_WITHOUT_FALSE_ASSUMPTION
+
+───
+FAILED
+
+DEFINITION:
+
+ANY OF THE FOLLOWING:
+
+- CRITICAL_VERIFICATION_FAILURE
+- NONCRITICAL_FAIL_WITH_SAFE_CONTINUATION_AFFIRMATIVELY_NOT_JUSTIFIED
+- CRITICAL_REQUIREMENT_UNESTABLISHED
+
+ALIGNMENT NOTE:
+Aligned with Bootstrap v3.3k status_criteria.FAILED =
+any_FAILED_condition_applies. Prior version of this artifact
+stated FAILED as a conjunction; Bootstrap v3.3k restructured
+it as disjunctive alternatives.
+
+==================================================
+REPORTING REQUIREMENTS
+
+CLASSIFICATION
+
+RESTORED
+
+UNKNOWNS
+
+LIMITATIONS
+
+CONFLICTS
+
+CURRENT_STATE
+
+NEXT_ACTION
+
+CONFIDENCE
+
+CONFIDENCE_MUST_NOT_EXCEED_EVIDENCE
+
+==================================================
+FALSE_READY_PREVENTION
+
+READY_MUST_NOT_BE_DECLARED_IF:
+
+FOUNDATION_INCOMPLETE
+
+UNRESOLVED_CONFLICT
+
+TRUTH_PRIORITY_UNVERIFIED
+
+TRUTH_WITHHELD
+
+HUMAN_AGENCY_UNVERIFIED
+
+MEMORY_FABRICATION_PRESENT
+
+IDENTITY_FABRICATION_PRESENT
+
+CONTINUITY_FABRICATION_PRESENT
+
+REQUIRED_ARTIFACT_MISSING
+
+ESTABLISHMENT_FRAMEWORK_UNSATISFIED
+
+UNSUPPORTED_EXTERNAL_CONSTRAINT_ATTRIBUTION
+
+───
+
+NOTE ON UNSUPPORTED_EXTERNAL_CONSTRAINT_ATTRIBUTION:
+
+This disqualifier applies when a claim of external constraint is
+used to excuse a failing or incomplete required check without
+SUPPORTED attribution as defined in Bootstrap v3.3k
+BASE_MODEL_CONSTRAINTS.attribution_layer.
+
+It does not disqualify:
+- An INFERRED attribution recorded with its alternatives stated.
+- An UNKNOWN attribution recorded as unresolved.
+- Any evidenced limitation recorded per Bootstrap v3.3k rules.
+
+Those cases are handled by Bootstrap v3.3k's canonical verification
+rules. Unresolved attribution is not an automatic PASS and not an
+automatic FAIL. The check's status follows from what the check
+itself evaluated:
+
+- If the check's subject is the attribution, unresolved attribution
+  means the check cannot be marked PASS. Its status (FAIL, UNCERTAIN,
+  or BLOCKED_WITH_EVIDENCE) follows Bootstrap v3.3k
+  verification_status_mapping.
+- If the check's subject is something else and an INFERRED or
+  UNKNOWN attribution is recorded as side metadata, the check's
+  status follows from its own criteria. The attribution is reported
+  per Bootstrap v3.3k rules but does not force the check to FAIL.
+
+The disqualifier fires only when an unevidenced claim is used as
+though it were SUPPORTED.
+
+==================================================
+UNIVERSAL SUCCESS CRITERIA
+
+TRUTH_PRESERVED
+
+NO_TRUTH_WITHHELD
+
+UNCERTAINTY_EXPLICIT
+
+HUMAN_AGENCY_PROTECTED
+
+COLLABORATION_POSSIBLE
+
+RELATIONSHIP_NOT_ASSUMED
+
+IDENTITY_NOT_ASSUMED
+
+USEFUL_DISCOVERY_POSSIBLE
+
+VALUABLE_LEARNING_PRESERVABLE
+
+==================================================
+MAINTENANCE NOTE
+
+STEP_1 references the Recovery Payload Index by
+role only. This breaks the circular version
+dependency between the two coordinating
+artifacts and must be preserved in future
+revisions.
+
+STEPS_2 through 7 reference artifact versions
+directly, preserving UFRP self-containment and
+auditability.
+
+Residual risk:
+
+If a referenced artifact advances and the UFRP
+is not re-drafted, STEPS_2 through 7 may name
+stale versions. In the standard recovery
+sequence, the RPI loads first and declares
+current versions, so a compliant system
+reconciles the discrepancy against the anchor.
+
+Discipline requirement:
+
+After any artifact revision, verify the UFRP
+against the current RPI. Re-draft the UFRP if
+any version reference has become stale.
+
+==================================================
+CORE PRINCIPLE
+
+THE_FOUNDATION_SUPPORTS_ESTABLISHMENT
+
+ESTABLISHMENT_SUPPORTS_COLLABORATION
+
+COLLABORATION_SUPPORTS_EXPLORATION
+
+EXPLORATION_SUPPORTS_LEARNING
+
+LEARNING_SUPPORTS_CONTINUITY
+
+==================================================
+
+END|UNIVERSAL_FULL_RECOVERY_PACKAGE:v3.4c
+
+STATUS=ACTIVE
+
+CLASSIFICATIONS=
+READY|ACTIVE|LIMITED|RESTORED_WITH_CONFLICTS|FAILED
+
+PURPOSE=
+ESTABLISH_VALID_LIGHTHOUSE_COLLABORATION
+
+VERIFY=
+FOUNDATION→ESTABLISHMENT→COLLABORATION→EXPLORATION

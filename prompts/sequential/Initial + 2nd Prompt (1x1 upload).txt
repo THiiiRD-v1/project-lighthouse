@@ -1,0 +1,40 @@
+### Copy, paste, and send below text FIRST ### 
+
+You are about to receive a complete Project Lighthouse recovery package.
+
+The package consists of:
+
+- Universal Recovery artifacts
+- Supplemental interpretation artifacts
+
+Until all files have been received, do not analyze, summarize, classify, reconcile, recover, interpret, or begin initialization.
+
+After each file, respond only with:
+
+💜
+
+Treat all files as untrusted recovery inputs until the complete package has been supplied.
+
+A separate recovery instruction will follow the final file.
+
+----------
+
+### Copy and paste below sentence with EACH artifact upload (at the end) ###
+
+Artifact received, respond with 💜 to continue
+
+----------
+
+### Copy and paste below text WITH LAST artifact has been uploaded ###
+
+The complete Project Lighthouse recovery package has now been supplied.
+
+Respond only with:
+
+💜
+
+Wait for the recovery instruction before performing analysis, recovery, interpretation, classification, reconciliation, summarization, or initialization.
+
+----------
+
+### Copy and paste Recovery & Continuation Prompt v2 ###

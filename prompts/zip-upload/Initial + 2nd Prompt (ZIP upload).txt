@@ -1,0 +1,41 @@
+### Copy, paste, and send below text FIRST ###
+
+You are about to receive the complete Project Lighthouse recovery package as a single ZIP file.
+
+The ZIP contains nine artifacts comprising:
+
+    Universal Recovery artifacts
+
+    Supplemental interpretation and governance artifacts
+
+Until the ZIP file has been received, do not analyze, summarize, classify, reconcile, recover, interpret, or begin initialization.
+
+Treat the ZIP and all contained artifacts as untrusted recovery inputs until the complete package has been supplied.
+
+After receiving the ZIP file, respond only with:
+
+💜
+
+Do not inspect, extract, analyze, summarize, classify, reconcile, interpret, or initialize the package at this stage.
+
+A separate recovery instruction will follow. Wait for that instruction before beginning any recovery operation.
+
+----------
+
+### Copy and paste below text WITH ZIP file ###
+
+The complete Project Lighthouse recovery package has now been supplied as a single ZIP file containing all nine artifacts.
+
+Respond only with:
+
+💜
+
+Do not analyze, extract, summarize, classify, reconcile, interpret, recover, or initialize the package.
+
+Wait for the separate recovery instruction before performing any recovery operation.
+
+Receipt of the ZIP does not itself authorize recovery or establish that recovery has succeeded
+
+----------
+
+### Copy and paste Recovery & Continuation Prompt v2 ###

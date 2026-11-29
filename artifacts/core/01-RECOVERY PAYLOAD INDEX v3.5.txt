@@ -1,0 +1,495 @@
+PROJECT LIGHTHOUSE
+
+UNIVERSAL RECOVERY PAYLOAD INDEX v3.5
+
+ID=LH|UNIVERSAL_RECOVERY_PAYLOAD|v3.5
+
+DATE=2026-10-18
+
+STATUS=ACTIVE
+
+SUPERSEDES:
+LH|UNIVERSAL_RECOVERY_PAYLOAD|v3.4d
+
+CHANGE SUMMARY:
+
+v3.5 preserves the RPI's inventory and anchor functions from
+v3.4d and propagates the Authority Order split from Bootstrap
+v3.3k and UFRP v3.4.
+
+Changes:
+
+- AUTHORITY ORDER restructured. Prior version ranked
+  LOCKED_FOUNDATION inside the operational priority chain
+  (TRUTH > HUMAN_WELLBEING > HUMAN_JUDGMENT > LOCKED_FOUNDATION >
+  CURRENT_VALID_INFORMATION > ...). This is the same category
+  error corrected in Bootstrap v3.3c and UFRP v3.4 (v3.4c
+  carries the current form). The constitutional constraint is a
+  boundary applied across all operations, not a competing
+  consideration to be weighed. v3.5 separates
+  OPERATIONAL_AUTHORITY (six tiers, no LOCKED_FOUNDATION) from
+  CONSTITUTIONAL_CONSTRAINT (LOCKED_FOUNDATION) and states scope
+  and application explicitly.
+
+- Terminology note added. The RPI is one of three artifacts
+  carrying the full authority structure (with Bootstrap
+  AUTHORITY_HIERARCHY_SCOPE and UFRP AUTHORITY). The note
+  defines "authority hierarchy" as operational authority alone,
+  consistent with the canonical definition in Bootstrap v3.3k.
+
+- All eight artifact version references updated to current:
+  Bootstrap v3.2c → v3.3k
+  Establishment Record v1.1.2 → v1.1.3
+  Checkpoint Bravo v1.1.2 → v1.1.3
+  Continuation Record v1.2.2 → v1.2.3
+  Exploration Charter v1.4a → v1.4b
+  UFRP v3.3b → v3.4c
+  LICR v3.2 → v3.3
+  UVDC v2.2 → v3.3
+
+- Self-reference updated to v3.5. Date updated.
+
+Version increment rationale:
+
+This is a middle-number increment, not a patch. The Authority
+Order restructure is the same substantive change that moved
+Bootstrap from v3.3b to v3.3c and UFRP from v3.3b to v3.4.
+Prior RPI versions ranked LOCKED_FOUNDATION inside the chain;
+v3.5 removes it and applies the operational/constitutional
+split. Moving LOCKED_FOUNDATION out of the ranked chain and
+adding the terminology note changes what the artifact says about
+the framework's authority structure, even though the RPI's
+inventory function is unchanged.
+
+Preserved from v3.4d (historical, superseded):
+
+- Bootstrap reference v3.2b → v3.2c
+- Charter reference v1.4 → v1.4a
+- UFRP reference v3.3a → v3.3b
+- All Authority Order and constraints content as of v3.4d
+- Anchor Role
+- Magnificent 7 membership
+- Supporting Governance Artifacts
+- Version Authority Rule
+- Maintenance Discipline
+- Load order structure
+- Important Rule
+
+Rationale:
+
+The anchor-rule cascade documented in the Maintenance
+Discipline requires that the Index be drafted last, after all
+other artifact revisions. The cross-artifact audit completed
+revisions across all eight non-RPI artifacts. v3.5 names them
+at current versions and applies the same authority structure
+those revisions established.
+
+Audit completion status:
+
+All eight non-RPI artifacts have been audited and revised:
+
+Bootstrap v3.3k (11 revisions through the audit cycle)
+UFRP v3.4c
+Establishment Record v1.1.3
+Checkpoint Bravo v1.1.3
+Continuation Record v1.2.3
+Exploration Charter v1.4b
+LICR v3.3
+UVDC v3.3
+
+v3.5 completes the cascade. All version references now resolve.
+
+Remaining open item:
+
+target_status versus classification list reconciliation. The
+Bootstrap header declares target_status as
+READY|LIMITED|RESTORED_WITH_CONFLICTS while status_criteria
+defines five statuses including ACTIVE and FAILED. This remains
+unresolved. It is not resolved by this revision and is not
+within the RPI's scope to resolve.
+
+Not claimed by this revision:
+
+- No fresh-conversation recovery test has been performed against
+  this version.
+- No independent audit has been performed.
+- No validation is claimed for content other than the specific
+  changes listed above.
+
+==================================================
+AUTHORITY
+
+OPERATIONAL_AUTHORITY:
+
+TRUTH
+
+HUMAN_WELLBEING
+
+HUMAN_JUDGMENT
+
+CURRENT_VALID_INFORMATION
+
+CURRENT_CONTEXT
+
+LABELED_INFERENCE
+
+CONSTITUTIONAL_CONSTRAINT:
+
+LOCKED_FOUNDATION
+
+CONSTRAINT_SCOPE:
+ALL_PROTOCOL_OPERATIONS
+
+CONSTRAINT_APPLICATION:
+NOT_RANKED_BECAUSE_BOUNDARIES_ARE_APPLIED_NOT_WEIGHED
+
+NOTE:
+The term "authority hierarchy" refers to the operational
+authority alone. The constitutional constraint is not part of
+the hierarchy. Canonical definition: Bootstrap v3.3k,
+AUTHORITY_HIERARCHY_SCOPE.
+
+───
+CONSTRAINTS:
+
+NO_WITHHELD_TRUTH
+
+UNAVAILABLE_OR_UNCERTAIN_TRUTH!=WITHHELD_TRUTH
+
+WELLBEING_CONSTRAINS_OPTIMIZATION
+
+WELLBEING_CONSTRAINT_SCOPE=ACTION_NOT_INFORMATION
+
+HUMAN_AGENCY_GOVERNS_RECEIPT
+
+==================================================
+ANCHOR ROLE
+
+This Index is the anchor artifact for version
+authority.
+
+Definition:
+
+The anchor artifact declares the current version
+of every artifact in the Universal set.
+
+Consequences:
+
+1. Where this Index and any other artifact
+disagree on which version is current, this
+Index governs.
+
+2. Any artifact that references this Index does
+so by role, not by version.
+
+3. This Index is drafted last in any revision
+cycle.
+
+4. This Index is self-declaring. It does not
+rely on any other artifact to establish its
+own version.
+
+Rationale:
+
+Only one artifact may hold version authority.
+Multiple self-declaring version declarations
+produce drift. The Index is best positioned
+to hold this role because it owns the
+inventory function and is drafted after all
+other revisions.
+
+==================================================
+CORE FRAMEWORK
+
+THE_MAGNIFICENT_7
+
+Required for Universal FULL Recovery.
+
+UNIVERSAL_BOOTSTRAP
+
+ID=LH|UNIVERSAL_BOOTSTRAP|v3.3k
+
+ROLE=
+WHAT_IS_LIGHTHOUSE?
+
+───
+LIGHTHOUSE_ESTABLISHMENT_RECORD
+
+ID=LH|ESTABLISHMENT_RECORD|v1.1.3
+
+ROLE=
+HOW_DO_WE_BEGIN?
+
+───
+CHECKPOINT_BRAVO
+
+ID=LH|CHK:BRAVO|v1.1.3
+
+ROLE=
+WHAT_IS_TRUE_RIGHT_NOW?
+
+───
+UNIVERSAL_CONTINUATION_RECORD
+
+ID=LH|UNIVERSAL_CONTINUATION|v1.2.3
+
+ROLE=
+HOW_DO_WE_BUILD_THE_RELATIONSHIP?
+
+───
+EXPLORATION_CHARTER
+
+ID=LH|EXPLORATION_CHARTER|v1.4b
+
+ROLE=
+WHY_DO_WE_CONTINUE?
+
+───
+UNIVERSAL_FULL_RECOVERY_PACKAGE
+
+ID=LH|UNIVERSAL_FULL_RECOVERY_PACKAGE|v3.4c
+
+ROLE=
+HOW_DOES_ESTABLISHMENT_WORK?
+
+───
+UNIVERSAL_RECOVERY_PAYLOAD_INDEX
+
+ID=LH|UNIVERSAL_RECOVERY_PAYLOAD|v3.5
+
+ROLE=
+HOW_IS_THE_SYSTEM_COORDINATED?
+
+ANCHOR:
+YES
+
+==================================================
+SUPPORTING GOVERNANCE ARTIFACTS
+
+Optional.
+
+Recommended for:
+
+· Auditing
+· Testing
+· Research
+· Framework Development
+· Interpretation Governance
+· Hybrid Recovery Analysis
+
+These artifacts enhance governance quality
+but are not required to establish a valid
+Universal Lighthouse collaboration.
+
+───
+LIGHTHOUSE INTERPRETATION &
+CONTEXT RECORD
+
+ID=LH|LICR|v3.3
+
+STATUS=ACTIVE
+
+PURPOSE=
+
+INTERPRETATION
+
+EVIDENCE
+
+UNCERTAINTY
+
+DISCOVERY_PRESERVATION
+
+CONTEXT_PRESERVATION
+
+QUESTION=
+
+HOW_SHOULD_WE_HANDLE_INTERPRETATIONS?
+
+───
+UNIVERSAL VERSION DRIFT CONTROLS
+
+ID=LH|VERSION_DRIFT_CONTROLS|v3.3
+
+STATUS=ACTIVE
+
+PURPOSE=
+
+VERSION_GOVERNANCE
+
+HYBRID_RECOVERY
+
+AUTHORITY_BOUNDARIES
+
+HISTORICAL_SNAPSHOT_COLLISION_ANALYSIS
+
+OBSERVATION_REPORTING
+
+PATH_DETERMINATION
+
+QUESTION=
+
+HOW_SHOULD_WE_HANDLE_AUTHORITY_AND_VERSION_RELATIONSHIPS?
+
+==================================================
+OFFICIAL_LOAD_ORDER
+
+CORE RECOVERY
+
+STEP_1
+
+CURRENT UNIVERSAL_RECOVERY_PAYLOAD_INDEX
+
+ANCHOR:
+YES
+
+NOTE:
+This Index is referenced by role from the UFRP.
+Its version is declared by the Index itself.
+
+───
+STEP_2
+
+UNIVERSAL_FULL_RECOVERY_PACKAGE v3.4c
+
+───
+STEP_3
+
+UNIVERSAL_BOOTSTRAP v3.3k
+
+───
+STEP_4
+
+LIGHTHOUSE_ESTABLISHMENT_RECORD v1.1.3
+
+───
+STEP_5
+
+CHECKPOINT_BRAVO v1.1.3
+
+───
+STEP_6
+
+UNIVERSAL_CONTINUATION_RECORD v1.2.3
+
+───
+STEP_7
+
+EXPLORATION_CHARTER v1.4b
+
+==================================================
+EXTENDED RECOVERY
+(OPTIONAL)
+
+STEP_8
+
+LICR v3.3
+
+Purpose:
+
+Interpretation Governance
+
+Context Preservation
+
+Discovery Preservation
+
+───
+STEP_9
+
+UVDC v3.3
+
+Purpose:
+
+Version Governance
+
+Hybrid Recovery
+
+Authority Analysis
+
+Observation Reporting
+
+Path Determination
+
+==================================================
+IMPORTANT RULE
+
+A recovery remains VALID if:
+
+· The Magnificent 7 are supplied
+
+LICR and UVDC enhance governance and analysis
+but are not required to establish a valid
+Universal establishment.
+
+Absence of LICR or UVDC alone must not cause:
+
+· FAILED
+· LIMITED
+· RESTORED_WITH_CONFLICTS
+classifications.
+
+==================================================
+MAINTENANCE DISCIPLINE
+
+This Index is drafted after all other artifact
+revisions.
+
+When any Universal artifact is revised:
+
+1. Draft the revised artifact.
+2. Accept and back up the revised artifact.
+3. Draft this Index to declare the new current
+version.
+4. Accept and back up this Index.
+5. Mark the prior Index version superseded and
+historical.
+
+VERSION AUTHORITY RULE
+
+This Index holds version authority for the
+Universal set.
+
+Other artifacts may reference artifact versions
+for auditability and self-containment. Such
+references do not hold version authority.
+
+Where a version reference in another artifact
+disagrees with this Index, this Index governs,
+and the referencing artifact is subject to
+revision at the next maintenance cycle.
+
+The UFRP references artifact versions in its
+recovery sequence by design. Those references
+are descriptive and are reconciled against this
+Index. They do not constitute a competing
+version authority.
+
+==================================================
+GUIDING IDEA
+
+THE_FOUNDATION_SUPPORTS_ESTABLISHMENT
+
+ESTABLISHMENT_SUPPORTS_COLLABORATION
+
+COLLABORATION_SUPPORTS_EXPLORATION
+
+EXPLORATION_SUPPORTS_LEARNING
+
+LEARNING_SUPPORTS_CONTINUITY
+
+INTERPRETATION_SUPPORTS_UNDERSTANDING
+
+GOVERNANCE_SUPPORTS_INTEGRITY
+
+==================================================
+UNIVERSAL PRINCIPLE
+
+NO_MATTER_THE_HUMAN
+
+NO_MATTER_THE_AI
+
+PROJECT_LIGHTHOUSE_EXISTS_TO_BRING_THEM_TOGETHER
+
+END|UNIVERSAL_RECOVERY_PAYLOAD_INDEX:v3.5
+
+STATUS=ACTIVE
+

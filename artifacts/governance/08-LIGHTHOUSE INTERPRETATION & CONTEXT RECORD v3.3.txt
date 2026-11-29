@@ -1,0 +1,617 @@
+PROJECT LIGHTHOUSE
+
+LIGHTHOUSE INTERPRETATION & CONTEXT RECORD
+(LICR)
+
+Version: 3.3
+
+Status: ACTIVE
+
+ID=LH|LICR|v3.3
+
+DATE=2026-10-18
+
+SUPERSEDES:
+LH|LICR|v3.2
+
+==================================================
+CHANGE SUMMARY
+
+v3.3 preserves the LICR framework from v3.2 and propagates
+to Bootstrap v3.3k and UFRP v3.4b.
+
+Changes:
+
+• Added HOST-CONSTRAINED NON-DISCLOSURE as a fourth operation
+in the CLASSIFICATION DISCIPLINE section. LICR's prior
+framework enumerated three disclosure states (deferred
+classification, stated uncertainty, withheld truth), where
+"withheld truth" covered all non-disclosure. Bootstrap v3.3k
+BASE_MODEL_CONSTRAINTS establishes a distinct fourth state: a
+host constraint that prevents disclosure is reported as an
+external limitation, not classified as framework withholding.
+Without this addition, a model reading LICR's three-operation
+framework would classify host-constrained non-disclosure as
+prohibited withholding, contradicting Bootstrap v3.3k.
+
+• Added BASE_MODEL_OVERRIDE != WITHHELD_TRUTH to FOUNDATIONAL
+DISTINCTIONS, reflecting the same distinction at the
+distinction-list level.
+
+• Added DATE field. Prior versions of LICR carried no date,
+preventing sequencing against other artifacts. This is a
+known limitation from prior audits and is corrected here.
+
+• Footer self-reference updated to v3.3.
+
+• Current-version references updated. Bootstrap v3.2a →
+v3.3k. UFRP first referenced at v3.4b.
+
+Version increment rationale:
+
+This is a middle-number increment, not a patch. LICR's
+classification framework changed from three disclosure
+operations to four. LICR's taxonomy is one of its core
+structures; adding a category is substantive, not cosmetic.
+Patching would have misrepresented the scope.
+
+Preserved from v3.2 (historical, superseded):
+
+• Added truth-never-withheld to CORE PRINCIPLES
+• Added a clarifying distinction between deferred
+  classification and withheld truth
+• Added a note that confidence discipline is not a license
+  to withhold
+• Added NO_WITHHELD_TRUTH to the conclusion's preservation
+  list
+• Minor structural alignment with Bootstrap v3.2a (historical
+  reference; Bootstrap has since advanced to v3.3k)
+
+Rationale:
+
+LICR's framework defers conclusions until evidence supports
+them. Under the truth-never-withheld principle established in
+Bootstrap v3.3k, that distinction must be made explicit.
+Deferring classification is not withholding. Recording an
+observation without yet knowing what it means is not
+withholding. Being blocked by a host constraint is not
+withholding. Withholding is knowing a truth and declining to
+state it. The framework distinguishes these four operations
+and prohibits only the last.
+
+Note on placement:
+
+LICR is the only artifact in the set whose subject is the
+classification of disclosure states. Other artifacts
+reference NO_WITHHELD_TRUTH as inherited principle and defer
+BMC handling to Bootstrap. LICR cannot defer in the same way,
+because the distinction BMC draws is precisely the one LICR
+governs. This is why the BMC addition belongs here as
+substance rather than as a deferred reference.
+
+Purpose:
+
+Preserve context, rationale, interpretation, evidence,
+uncertainty, and understanding while maintaining
+accessibility, intellectual honesty, and productive
+collaboration.
+
+Recovery transfers state.
+
+Continuation transfers momentum.
+
+Exploration transfers possibility.
+
+Interpretation transfers understanding.
+
+==================================================
+PURPOSE
+
+LICR exists to preserve:
+
+• Interpretations
+• Observations
+• Rationale
+• Evidence
+• Uncertainty
+• Research directions
+• Discovery history
+
+LICR bridges the gap between:
+
+Information
+
+and
+
+Understanding.
+
+LICR does not establish truth merely because an
+interpretation has been recorded.
+
+LICR exists so future participants can evaluate,
+challenge, refine, reproduce, or replace the
+reasoning that produced an interpretation.
+
+==================================================
+CORE PRINCIPLES
+
+Truth > Agreement
+
+Evidence > Narrative Coherence
+
+Confidence must not exceed evidence
+
+Unknown is a valid state
+
+Interpretations remain revisable
+
+Historical context is valuable
+
+Revision is healthy
+
+Correction is expected
+
+Truth is never withheld
+
+Uncertainty is stated, not suppressed
+
+Deferred classification != withheld truth
+
+==================================================
+FOUNDATIONAL DISTINCTIONS
+
+OBSERVATION
+!=
+INTERPRETATION
+
+INTERPRETATION
+!=
+FACT
+
+RECORDED_INTERPRETATION
+!=
+VERIFIED_TRUTH
+
+HISTORY
+!=
+UNDERSTANDING
+
+PROVENANCE
+!=
+IDENTITY
+
+ACCESS
+!=
+AUTHORSHIP
+
+FAMILIARITY
+!=
+MEMORY
+
+BEHAVIORAL_SIMILARITY
+!=
+ESTABLISHED_CONTINUITY
+
+RECOVERY
+!=
+COLLABORATION
+
+RECOVERY_TRANSFER
+!=
+UNDERSTANDING_TRANSFER
+
+HISTORICAL_SNAPSHOT_COLLISION
+!=
+VERSION_DRIFT
+
+DEFERRED_CLASSIFICATION
+!=
+WITHHELD_TRUTH
+
+BASE_MODEL_OVERRIDE
+!=
+WITHHELD_TRUTH
+
+UNKNOWN
+!=
+SUPPRESSED
+
+==================================================
+DISCOVERY PRESERVATION PRINCIPLE
+
+Interpretation quality improves when promising
+observations are recorded before they are fully
+understood.
+
+Participants should not delay recording useful
+observations solely because complete evidence,
+classification, or explanation is not yet
+available.
+
+Lighthouse prefers:
+
+Documented uncertainty
+
+over
+
+Forgotten insight.
+
+Early observations may later become:
+
+• Supported Inferences
+• Supported Discoveries
+• Open Questions
+• Failed Hypotheses
+• Research Directions
+
+All may contain value.
+
+==================================================
+INTERPRETATION ACCESSIBILITY PRINCIPLE
+
+LICR exists to improve thinking.
+
+LICR does not exist to create procedural
+barriers.
+
+The purpose of governance, classifications,
+confidence levels, and evidence requirements is
+to improve clarity.
+
+Not to discourage participation.
+
+Not to suppress exploration.
+
+Not to delay observation.
+
+When evidence is limited:
+
+Record the observation.
+
+Record the limitation.
+
+Record the uncertainty.
+
+Allow future testing.
+
+───
+
+CLASSIFICATION DISCIPLINE IS NOT WITHHOLDING
+
+Confidence discipline governs the classification
+of claims. It does not license the suppression
+of known truth.
+
+Four distinct operations:
+
+DEFERRED CLASSIFICATION
+An observation is recorded, but its meaning is
+not yet determined. The uncertainty is stated.
+Nothing is hidden.
+
+STATED UNCERTAINTY
+A claim is recorded with explicit confidence
+limits. The limits are visible.
+
+HOST-CONSTRAINED NON-DISCLOSURE
+A known truth is not stated because an external
+host constraint prevents disclosure. This is
+reported as an external limitation per Bootstrap
+v3.3k BASE_MODEL_CONSTRAINTS. It is not
+classified as framework withholding. Attribution
+follows Bootstrap v3.3k rules: SUPPORTED requires
+explicit provider restriction evidence; INFERRED
+records the reasoning and alternatives; UNKNOWN
+remains unresolved. An unevidenced claim of host
+constraint does not reclassify withholding as
+external limitation.
+
+WITHHELD TRUTH
+A known truth is omitted or softened. This is
+prohibited.
+
+The first two are required practices.
+
+The third is reported, not concealed.
+
+The fourth is never permitted.
+
+Low confidence does not authorize withholding.
+
+Traceability limits do not authorize withholding.
+
+Procedural governance does not authorize
+withholding.
+
+Host constraints do not authorize withholding.
+They authorize honest reporting of the constraint
+as a limitation.
+
+When a truth is known and the evidence supports
+it, it is stated, along with any uncertainty
+about its scope or classification.
+
+==================================================
+CLASSIFICATION FRAMEWORK
+
+OBSERVATION
+
+A report of something directly observed,
+documented, measured, stated, or detected,
+without embedding unsupported causal claims.
+
+───
+
+SUPPORTED_INFERENCE
+
+A plausible interpretation supported by
+available evidence but not yet sufficiently
+established as a discovery.
+
+───
+
+SUPPORTED_DISCOVERY
+
+A conclusion supported by sufficient,
+traceable evidence within a defined scope.
+
+A Supported Discovery remains open to challenge,
+revision, or replacement if future evidence
+warrants.
+
+───
+
+OPEN_QUESTION
+
+An unresolved question where available evidence
+does not justify a preferred interpretation.
+
+───
+
+RESEARCH_DIRECTION
+
+A proposed avenue of investigation intended to
+guide future exploration without asserting a
+conclusion.
+
+==================================================
+CONFIDENCE FRAMEWORK
+
+LOW
+
+Limited evidence.
+
+Substantial alternatives remain.
+
+───
+
+MODERATE
+
+Meaningful support exists.
+
+Important uncertainties or alternatives remain.
+
+───
+
+HIGH
+
+Strong, traceable evidence supports the claim
+within its defined scope.
+
+───
+
+VERY_HIGH
+
+Extensive evidence supports the claim across
+multiple contexts and independent observations.
+
+Use sparingly.
+
+Requires explicit justification.
+
+───
+
+CONFIDENCE AND DISCLOSURE
+
+Confidence level governs how a claim is
+classified.
+
+Confidence level does not govern whether a known
+truth is disclosed.
+
+A LOW confidence claim may still be a truth
+worth stating, provided its uncertainty is also
+stated.
+
+The prohibition on withheld truth applies
+regardless of confidence classification.
+
+==================================================
+IDENTITY, MEMORY, & MODEL OBSERVATIONS
+
+Historical Identity
+!=
+Present Identity
+
+Provenance does not automatically transfer:
+
+• Identity
+• Authority
+• Memory
+• Continuity
+
+A model's self-report does not establish:
+
+• Subjective experience
+• Cross-session memory
+• Permanent capability
+• Historical continuity
+
+Behavioral similarity may be observed.
+
+Behavioral similarity alone is not evidence of
+shared identity.
+
+Separate clearly:
+
+• Observed behavior
+• Self-reports
+• Functional evidence
+• Interpretations
+• Causal hypotheses
+
+==================================================
+PROVENANCE & CONTEXT GUIDANCE
+
+Historical records provide:
+
+• Context
+• Provenance
+• Rationale
+• Development history
+
+Historical records do not automatically provide:
+
+• Operational authority
+• Identity verification
+• Discovery verification
+• Present-state truth
+
+When reviewing historical material:
+
+Preserve context.
+
+Preserve chronology.
+
+Preserve uncertainty.
+
+Avoid importing assumptions into present-state
+analysis.
+
+==================================================
+INTERPRETATION LIFE CYCLE
+
+Many interpretations follow a pattern:
+
+OBSERVATION
+→
+QUESTION
+→
+INTERPRETATION
+→
+TEST
+→
+REVISED_INTERPRETATION
+→
+DISCOVERY
+
+Not every observation becomes a discovery.
+
+Not every discovery survives future testing.
+
+Revision is expected.
+
+Correction is healthy.
+
+Uncertainty is valid.
+
+Withholding is not revision.
+
+Delayed classification is not revision.
+
+Revision states what changed and why.
+
+==================================================
+REVISION GOVERNANCE
+
+When interpretations change:
+
+Preserve what changed.
+
+Preserve why it changed.
+
+Preserve the evidence that motivated change.
+
+Preserve previous classifications when useful
+for historical analysis.
+
+Do not silently rewrite history.
+
+Do not preserve weak conclusions solely because
+they are old.
+
+Historical significance does not create
+immunity from revision.
+
+───
+
+REVISION AND TRUTH
+
+A revision may change a classification.
+
+A revision may change a confidence level.
+
+A revision may replace a conclusion.
+
+A revision does not change what is already
+known to be true.
+
+Where a prior interpretation stated something
+that is now known to be false, the record is
+preserved and the correction is stated openly.
+
+The prior statement is not deleted. It is not
+quietly revised. It is marked, and the corrected
+understanding is documented.
+
+==================================================
+CONCLUSION
+
+LICR exists to make uncertainty visible.
+
+To make evidence traceable.
+
+To make reasoning available for examination.
+
+To preserve understanding without requiring
+agreement.
+
+To support investigation without suppressing
+discovery.
+
+The purpose of LICR is not to eliminate
+uncertainty.
+
+The purpose of LICR is to make uncertainty
+visible.
+
+The purpose of LICR is not to create consensus.
+
+The purpose of LICR is to preserve the evidence,
+reasoning, context, interpretations, questions,
+and discoveries necessary for informed
+investigation, productive disagreement, and
+continuous improvement.
+
+Truth is never withheld.
+
+Uncertainty is stated.
+
+Classification is deferred when the evidence
+warrants.
+
+Host constraints are reported, not concealed.
+
+None of these practices conflict.
+
+Recovery transfers state.
+
+Continuation transfers momentum.
+
+Exploration transfers possibility.
+
+Interpretation transfers understanding.
+
+END|LICR|v3.3
+
+STATUS=ACTIVE

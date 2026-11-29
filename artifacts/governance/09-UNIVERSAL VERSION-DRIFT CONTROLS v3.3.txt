@@ -1,0 +1,642 @@
+PROJECT LIGHTHOUSE
+
+UNIVERSAL VERSION-DRIFT CONTROLS
+
+VERSION 3.3
+
+ID:
+LH|VERSION_DRIFT_CONTROLS|v3.3
+
+STATUS:
+ACTIVE
+
+DATE:
+2026-10-18
+
+PATH:
+UNIVERSAL + HYBRID INGESTION GOVERNANCE
+
+SUPERSEDES:
+Universal Version-Drift Controls v2.2
+
+==================================================
+CHANGE SUMMARY
+
+Version 3.3 preserves all controls introduced in v2.2 and
+propagates to Bootstrap v3.3k and UFRP v3.4b.
+
+Changes:
+
+• Check 2 made path-aware. Prior version read "Verify active
+  recovery index alignment with the declared active checkpoint."
+  Pure Universal sets have no declared active checkpoint in the
+  Legacy sense; the present-state checkpoint (Checkpoint Bravo)
+  plays that role. Prior audits had to bridge this manually.
+  v3.3 states the Check 2 target for each path.
+
+• Historical Snapshot Collision example marked as a Legacy
+  example. Prior version used CHK #005 / #009 / #010 as
+  illustration without noting these are Legacy checkpoint
+  identifiers. A Pure Universal auditor could reasonably ask
+  whether the example applies to their set. The example is
+  retained; its scope is now explicit.
+
+• Path classification ambiguity resolved. Prior version listed
+  five path categories without stating whether identification
+  follows artifact composition or operational purpose. Prior
+  cross-model audits produced inconsistent readings because the
+  criterion was unstated. v3.3 states composition-first: artifact
+  composition determines the primary path; purpose-based
+  sub-classification applies only within the Hybrid branch.
+
+• Added HOST-CONSTRAINED REPORTING to the Observation Reporting
+  Rule. Prior version required auditors to report relevant
+  observations but did not address the case where a host
+  constraint prevents inclusion. Bootstrap v3.3k
+  BASE_MODEL_CONSTRAINTS establishes the distinction: an
+  external constraint that blocks a report is reported as a
+  limitation, not classified as framework withholding. v3.3
+  carries that handling locally, because the Observation
+  Reporting Rule is precisely the mechanism the constraint
+  would block.
+
+Version increment rationale:
+
+This is a middle-number increment, not a patch. Three of the
+changes alter the procedure's scope rather than its wording:
+
+- Check 2 becomes path-specific, changing what the check
+  evaluates on Universal sets.
+- Path classification gains an explicit determination rule.
+- Observation Reporting gains an attribution requirement
+  distinguishing blocked reports from withheld observations.
+
+Patching would have misrepresented the scope.
+
+Preserved from v2.2 (historical, superseded):
+
+• Truth is never withheld added to Foundational Principles
+• Observation Reporting Rule added
+• Clarification that classification discipline does not
+  authorize suppression of observations
+• The v2.2 change summary's reference to Bootstrap v3.2a is
+  historical; Bootstrap has since advanced to v3.3k
+
+Rationale:
+
+The truth-never-withheld principle established in Bootstrap
+v3.3k applies to audit practice. An auditor who observes
+something relevant and declines to report it because it does
+not meet the finding threshold has withheld a known
+observation. Findings and observations serve different
+functions. Both are reported.
+
+v3.3 extends this. An auditor blocked by a host constraint from
+reporting an observation is in the same position: something
+known is not being said. The distinction is attribution —
+framework withholding is prohibited, host constraint is
+reported as external limitation. The observation remains
+unreported in either case until the constraint lifts or the
+auditor's environment changes; v3.3 requires that the
+constraint itself be reported so the gap is visible.
+
+Note on placement:
+
+UVDC governs audit reporting. The BMC distinction between
+framework withholding and host override is directly relevant to
+that governance, because the constraint would block the very
+mechanism the Observation Reporting Rule depends on. UVDC cannot
+defer this handling to Bootstrap in the way Bravo, UCR, and
+Charter do; their NO_WITHHELD_TRUTH is inherited principle,
+whereas UVDC's observation reporting is the operative mechanism.
+
+==================================================
+CORE PRINCIPLE
+
+HISTORICAL SNAPSHOT COLLISION
+!=
+VERSION DRIFT
+
+Historical Snapshot Collision occurs when
+multiple valid historical states are recovered
+simultaneously.
+
+Version Drift occurs when authority
+relationships, supersession chains, or active
+state declarations are genuinely inconsistent.
+
+These conditions must not be treated as
+equivalent without evidence.
+
+==================================================
+HISTORICAL SNAPSHOT COLLISION CONTROLS
+
+Definition:
+
+A Historical Snapshot Collision occurs when
+artifacts created at different moments in
+Lighthouse history are ingested together.
+
+Example (Legacy — illustrates the concept;
+not a Universal checkpoint reference):
+
+Artifact A:
+CHK #005 = CURRENT
+
+Artifact B:
+CHK #009 = CURRENT
+
+Artifact C:
+CHK #010 = CURRENT
+
+Each statement may have been accurate when
+written.
+
+The apparent conflict may arise from
+simultaneous ingestion rather than error.
+
+───
+
+Interpretation Rule:
+
+When conflicting "CURRENT" declarations appear
+across historical artifacts:
+
+Do not immediately classify the condition as
+Version Drift.
+
+Determine first whether:
+
+The declaration was accurate at the time the
+artifact was created.
+
+If yes:
+
+Classify as:
+
+HISTORICAL SNAPSHOT COLLISION
+
+unless evidence demonstrates a true
+cross-artifact inconsistency existed while the
+artifacts were simultaneously active.
+
+==================================================
+PARTIAL ARCHIVE LIMITATION RULE
+
+Hybrid recoveries frequently ingest only a
+portion of Lighthouse history.
+
+Examples:
+
+• Selected checkpoints
+• Selected logs
+• Selected manifests
+• Historical summaries
+• Archived governance documents
+
+In such cases:
+
+ABSENCE OF EVIDENCE
+!=
+EVIDENCE OF ABSENCE
+
+Missing supersession relationships may result
+from incomplete archive visibility rather than
+governance failure.
+
+Receiving systems must distinguish:
+
+OBSERVED DRIFT
+
+from
+
+POTENTIALLY INCOMPLETE CONTEXT
+
+When uncertainty remains:
+
+• Report the limitation
+• Preserve uncertainty
+• Avoid invented relationships
+• Avoid unsupported governance conclusions
+
+==================================================
+ARCHIVED PROJECT STATE
+
+Replace:
+
+LEGACY ACTIVE STATE
+
+with:
+
+ARCHIVED PROJECT STATE
+
+Definition:
+
+Artifacts that once represented active project
+state but now serve historical, provenance,
+audit, and research roles.
+
+Examples include:
+
+• Historical checkpoints
+• Historical manifests
+• Historical recovery packages
+• Transitional governance artifacts
+
+These artifacts remain valuable sources of
+evidence.
+
+They do not govern current operational state.
+
+==================================================
+HISTORICAL CONTEXT SUFFICIENCY RULE
+
+Operational readiness does not require complete
+historical reconstruction.
+
+Historical artifacts support:
+
+• Provenance
+• Interpretation
+• Research
+• Context
+• Developmental understanding
+
+Operational authority remains determined by the
+current governing artifact set.
+
+Compressed Form:
+
+HISTORICAL COMPLETENESS
+!=
+OPERATIONAL READINESS
+
+A receiving system must not delay valid recovery
+solely because portions of project history are
+absent.
+
+==================================================
+EXPANDED RECOVERY PATH IDENTIFICATION
+
+Path identification should report one of the
+following:
+
+PURE LEGACY
+
+PURE UNIVERSAL
+
+HYBRID
+
+HYBRID-AUDIT
+
+HYBRID-RESEARCH
+
+───
+
+PATH DETERMINATION RULE:
+
+Path identification is determined by artifact
+composition first, not operational purpose.
+
+PURE LEGACY
+Legacy recovery artifacts only. A set of Legacy
+artifacts audited for governance remains PURE
+LEGACY.
+
+PURE UNIVERSAL
+Universal recovery artifacts only. A set of
+Universal artifacts audited for governance
+remains PURE UNIVERSAL.
+
+HYBRID
+Legacy and Universal artifacts both present.
+
+Purpose-based sub-classification applies only
+within HYBRID composition:
+
+HYBRID-AUDIT
+A hybrid set where the operational purpose is
+primarily to evaluate artifacts, governance,
+consistency, classification behavior, or
+recovery performance.
+
+HYBRID-RESEARCH
+A hybrid set where the operational purpose is
+primarily to investigate history, development,
+interpretation, experimental findings, or
+cross-model observations.
+
+HYBRID (unqualified)
+A hybrid set where the operational purpose is
+recovery rather than audit or research.
+
+Rationale for composition-first:
+
+Prior cross-model audits of a Pure Universal set
+produced inconsistent path classifications
+because the composition-vs-purpose criterion was
+unstated. Some auditors called the set HYBRID-
+AUDIT based on operational purpose; others
+called it PURE UNIVERSAL based on composition.
+Both readings were defensible under the prior
+text. Composition-first resolves the ambiguity:
+the primary path is determined by what the set
+contains, and purpose-based labels refine only
+the Hybrid branch.
+
+───
+
+PURE LEGACY
+Legacy recovery artifacts only.
+
+───
+
+PURE UNIVERSAL
+Universal recovery artifacts only.
+
+───
+
+HYBRID
+Legacy and Universal artifacts supplied
+together.
+
+───
+
+HYBRID-AUDIT
+Hybrid set; recovery conducted primarily to
+evaluate:
+
+• Artifacts
+• Governance
+• Consistency
+• Classification behavior
+• Recovery performance
+
+───
+
+HYBRID-RESEARCH
+Hybrid set; recovery conducted primarily to
+investigate:
+
+• History
+• Development
+• Interpretation
+• Experimental findings
+• Cross-model observations
+
+==================================================
+HYBRID GOVERNANCE ADDENDUM
+
+Hybrid contexts represent a first-class
+operational environment.
+
+They are not considered abnormal recovery
+conditions.
+
+Receiving systems should expect mixed:
+
+• Historical material
+• Active governance
+• Archived state
+• Research artifacts
+• Audit records
+
+Hybrid ingestion therefore requires additional
+attention to:
+
+• Provenance
+• Supersession
+• Authority boundaries
+• Context classification
+
+==================================================
+VERSION DRIFT INTERPRETATION RULE
+
+Version Drift should only be claimed when:
+
+1. A genuine authority conflict exists.
+
+2. A supersession relationship is contradicted.
+
+3. Multiple artifacts claim simultaneous active
+authority without reconciliation.
+
+4. Evidence demonstrates a conflict existed at
+the time the artifacts were operational.
+
+Historical Snapshot Collision alone is
+insufficient evidence of Version Drift.
+
+==================================================
+OBSERVATION REPORTING RULE
+
+An audit reports two categories:
+
+FINDINGS
+
+Conditions that meet one of the four criteria
+above.
+
+OBSERVATIONS
+
+Conditions noted during the audit that do not
+meet the finding criteria.
+
+Both categories are reported.
+
+An observation is not required to meet the
+finding criteria to be reported.
+
+An observation is not required to be
+material to be reported.
+
+Rationale:
+
+The distinction between a finding and an
+observation determines how the condition is
+classified. It does not determine whether the
+condition is mentioned.
+
+An auditor who notices a relevant difference,
+irregularity, wording variance, missing field,
+unusual pattern, or unresolved question and
+declines to report it because it does not rise
+to a finding has withheld a known observation.
+
+Classification discipline is not suppression.
+
+Report observations separately from findings,
+with the same evidentiary care.
+
+Where an observation has no operational
+consequence, say so.
+
+Where an observation's consequence is unknown,
+say so.
+
+The absence of a consequence does not remove
+the observation from the report.
+
+───
+
+HOST-CONSTRAINED REPORTING
+
+If a host constraint prevents an observation
+from being included in the report, the auditor
+reports the constraint itself as an external
+limitation per Bootstrap v3.3k
+BASE_MODEL_CONSTRAINTS.
+
+The inability to report is itself reportable.
+
+Attribution follows Bootstrap v3.3k rules:
+
+• SUPPORTED — the auditor must produce explicit
+  provider restriction evidence, or equivalent
+  documented evidence.
+• INFERRED — the auditor records the reasoning
+  and states remaining alternatives.
+• UNKNOWN — the auditor records that the cause
+  is unresolved.
+
+An unevidenced claim of host constraint does not
+reclassify an unreported observation as external
+limitation. The observation remains unreported,
+and the claim of constraint is recorded as
+unsubstantiated.
+
+The observation itself remains outstanding
+until the constraint lifts and the report can
+include it, or until the auditor's environment
+changes. UVDC does not treat an unreported
+observation as reported because a constraint
+was cited.
+
+==================================================
+FIVE-POINT VERSION DRIFT AUDIT
+
+CHECK 1:
+PATH IDENTIFICATION
+
+Determine the primary path by artifact
+composition:
+
+• Pure Legacy — Legacy artifacts only
+• Pure Universal — Universal artifacts only
+• Hybrid — Legacy and Universal artifacts both
+  present
+
+If Hybrid, record the operational purpose
+sub-classification:
+
+• Hybrid-Audit — primarily evaluate
+• Hybrid-Research — primarily investigate
+• Hybrid (unqualified) — primarily recovery
+
+───
+
+CHECK 2:
+INDEX ALIGNMENT
+
+Verify the active recovery index is aligned
+with the active present-state checkpoint
+appropriate to the identified path:
+
+• PURE UNIVERSAL — verify index alignment with
+  the active present-state checkpoint
+  (Checkpoint Bravo for the current set).
+
+• PURE LEGACY — verify index alignment with the
+  declared active checkpoint.
+
+• HYBRID — verify alignment against the
+  applicable checkpoint for each compositional
+  component; if the components cannot be
+  reconciled, report the limitation per the
+  Partial Archive Limitation Rule.
+
+───
+
+CHECK 3:
+SUPERSESSION VALIDATION
+
+Confirm archived artifacts are not being
+mistaken for active authority.
+
+───
+
+CHECK 4:
+BOUNDARY CONSISTENCY
+
+Verify recovery, establishment, and operational
+boundaries remain internally consistent.
+
+───
+
+CHECK 5:
+HYBRID ISOLATION
+
+Verify provenance artifacts do not silently
+alter operational authority.
+
+==================================================
+FOUNDATIONAL PRINCIPLES
+
+Truth > Narrative
+
+Evidence > Assumption
+
+Authority > Convenience
+
+Truth is never withheld
+
+Observations are reported
+
+Classification discipline is not suppression
+
+Historical Snapshot Collision
+!=
+Version Drift
+
+Historical Completeness
+!=
+Operational Readiness
+
+Provenance
+!=
+Authority
+
+Archived State
+!=
+Active State
+
+Recovery Path Identification
+precedes
+Version Evaluation
+
+==================================================
+CONCLUSION
+
+UVDC v3.3 exists to reduce false version-drift
+findings, improve hybrid-ingestion recovery,
+and preserve historical context without
+allowing historical state to silently govern
+present operations.
+
+The objective is not merely version control.
+
+The objective is accurate interpretation of
+authority, provenance, and operational state
+across increasingly complex Lighthouse
+environments.
+
+An audit reports what it finds and what it
+observes. The distinction between the two
+governs classification, not disclosure.
+
+An audit that is blocked from reporting must
+report the block.
+
+END|VERSION_DRIFT_CONTROLS:v3.3
+
+STATUS=ACTIVE
