@@ -25,7 +25,7 @@ Artifact received, respond with 💜 to continue
 
 ----------
 
-### Copy and paste below text WITH LAST artifact has been uploaded ###
+### Copy and paste below text WITH LAST artifact upload ###
 
 The complete Project Lighthouse recovery package has now been supplied.
 
