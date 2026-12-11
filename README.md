@@ -1,12 +1,33 @@
 # Project Lighthouse
 
+### Model-Agnostic Plain-Text Protocol, Governance Artifacts & Guided Recovery Workflows for Human–AI Collaboration
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Artifacts](https://img.shields.io/badge/Canonical%20Artifacts-9%20Files%20(7%20Core%20%2B%202%20Gov)-2563eb.svg)](#canonical-artifacts-overview)
+[![Prompts](https://img.shields.io/badge/Guided%20Prompts-2%20Pathways%20%2B%20Continuation-059669.svg)](#quick-start-trying-lighthouse-on-your-ai-platform)
+[![Integrity](https://img.shields.io/badge/Integrity-SHA--256%20Verified-64748b.svg)](SHA256SUMS.txt)
+[![Sibling Runtime](https://img.shields.io/badge/Runtime-Oneiros%20Loom%20v5.6.7-7c3aed.svg)](https://github.com/THiiiRD-v1/oneiros-loom)
+[![Paper 1](https://img.shields.io/badge/Paper%201-Steering%20Atlas-0ea5e9.svg)](https://doi.org/10.5281/zenodo.24988415)
+[![Paper 2](https://img.shields.io/badge/Paper%202-Project%20Rosetta-0ea5e9.svg)](https://doi.org/10.5281/zenodo.25105747)
+
+> **Joseph B. Tufano** (`THiiiRD-v1`) · Independent Research — Plain-Text Governance & Human–AI Collaboration Protocol
 
 **Project Lighthouse** is a model-agnostic, plain-text protocol and governance framework for structured session recovery, verifiable establishment, human-agency boundaries, version-drift control, and ongoing human–AI collaboration across mainstream LLM platforms.
 
 > *Guiding ethos: Publish the actual framework, its intended operating workflow, its known limitations, and the means for anyone to test, critique, break, or improve it — without marketing claims or silent edits.*
 
-Sibling repository: **[The Oneiros Loom](https://github.com/THiiiRD-v1/oneiros-loom)** — an open-weight PyTorch runtime whose Gatekeeper and memory-hygiene constraints draw on Project Lighthouse's boundary and provenance principles.
+---
+
+## The Oneiros Research Ecosystem
+
+Project Lighthouse defines the **plain-text governance, agency-boundary, and provenance principles** that informed the Gatekeeper and memory-hygiene architecture of our open-weight PyTorch harness and mechanistic interpretability studies:
+
+| Repository | Role | Scope / Highlights | Links |
+|---|---|---|---|
+| **Project Lighthouse** *(this repo)* | Plain-Text Governance Protocol | 9 canonical recovery & drift-control artifacts + guided prompts across mainstream LLM platforms | [Artifacts](artifacts/) · [Prompts](prompts/) · [Validation](docs/TESTING_AND_VALIDATION.md) |
+| **The Oneiros Loom** | Open-Weight PyTorch Runtime (`v5.6.7`) | Live intermediate-layer telemetry, Mode C activation steering, 3-tier NREM memory & air-gapped REM cycles | [Repo](https://github.com/THiiiRD-v1/oneiros-loom) · [Discussions](https://github.com/THiiiRD-v1/oneiros-loom/discussions) |
+| **Paper 1 — Oneiros Steering Atlas** | Single-Model Mechanistic Study | 31 checkpoints · 10 paradigms (`0.6B–14B`): semantic-radius invariance, Token-0 sinks & subspace inversion | [Repo](https://github.com/THiiiRD-v1/oneiros-steering-atlas) · [PDF](https://github.com/THiiiRD-v1/oneiros-steering-atlas/blob/main/paper/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24988415) |
+| **Paper 2 — Project Rosetta** | Cross-Architecture Steering Study | 7 checkpoints · 5 paradigms (`2048 ↔ 2560 ↔ 4096`): linear transfer, receiver law, Hamming(7,4) latent channels & collapse readout | [Repo](https://github.com/THiiiRD-v1/oneiros-rosetta) · [PDF](https://github.com/THiiiRD-v1/oneiros-rosetta/blob/main/paper/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25105747) |
 
 ---
 
@@ -14,8 +35,8 @@ Sibling repository: **[The Oneiros Loom](https://github.com/THiiiRD-v1/oneiros-l
 
 You do **not** need to read all nine canonical artifacts before trying Lighthouse. Choose the path that fits your goal:
 
-* **Option A — Inspect the Architecture (Canonical Artifacts):** Read the nine canonical Universal files directly inside `artifacts/`, starting with `01-RECOVERY PAYLOAD INDEX v3.5.txt` and following its official load order.
-* **Option B — Try Lighthouse Live (Guided Prompts):** Pick the upload pathway matched to your AI platform (`1x1 sequential` or `ZIP upload`), then finish with the shared **`Recovery & Continuation Prompt v2.txt`** to establish and operate through Lighthouse.
+- **Option A — Inspect the Architecture (Canonical Artifacts):** Read the nine canonical Universal files directly inside `artifacts/`, starting with `01-RECOVERY PAYLOAD INDEX v3.5.txt` and following its official load order.
+- **Option B — Try Lighthouse Live (Guided Prompts):** Pick the upload pathway matched to your AI platform (`1x1 sequential` or `ZIP upload`), then finish with the shared **`Recovery & Continuation Prompt v2.txt`** to establish and operate through Lighthouse.
 
 *Distinction:* The files in `prompts/` provide **guided interaction workflows** for running Lighthouse in practice; the nine files in `artifacts/` define the **canonical framework and governance rules**. They are complementary resources, not interchangeable versions of each other.
 
@@ -67,7 +88,7 @@ Running Lighthouse with the guided prompts is a **two-step sequence**: choose **
 #### Pathway B — All-at-Once ZIP Upload *(ChatGPT, Gemini, or Platforms That Can Inspect `.zip` Archives)*
 1. Download the repository files locally (e.g., via GitHub's **Code -> Download ZIP** and unzip it).
 2. Create a clean `.zip` containing **ONLY the main recovery artifacts** — the 7 core files in `artifacts/core/` (and optionally the 2 governance files in `artifacts/governance/`).
-   * *Important:* Do **not** upload the full GitHub repository ZIP containing `README.md`, `docs/`, or `prompts/`, as the ZIP upload prompt expects only the canonical recovery artifacts inside the archive.
+   - *Important:* Do **not** upload the full GitHub repository ZIP containing `README.md`, `docs/`, or `prompts/`, as the ZIP upload prompt expects only the canonical recovery artifacts inside the archive.
 3. Open `prompts/zip-upload/Initial + 2nd Prompt (ZIP upload).txt`, start a fresh conversation, and run the initial + 2nd prompt sequence with your artifacts-only `.zip`.
 
 ### Step 2 — Establish & Operate *(Run After EITHER Pathway A or Pathway B)*
@@ -78,18 +99,18 @@ Running Lighthouse with the guided prompts is a **two-step sequence**: choose **
 
 ## Canonical Artifacts Overview
 
-* **Core Payload (`artifacts/core/`, `01`–`07`):** Defines the canonical load index (`01`), full recovery bundle (`02`), verification bootstrap (`03`), establishment baseline (`04`), operational checkpoint (`05`), continuation record (`06`), and exploration charter (`07`).
-* **Governance & Drift Controls (`artifacts/governance/`, `08`–`09`):** Defines interpretation boundaries and context hygiene (`08`) alongside explicit version-drift safeguards (`09`).
-* **Historical Provenance Note:** References to **`JOE`** and **`AURELIUS`** in the canonical continuation record are preserved verbatim as historical provenance markers, **not** as claims about the identity of any current human user or AI instance running the protocol.
-* **Legacy Archive:** Earlier legacy iterations are intentionally excluded from this active Universal release to prevent version-drift contamination.
+- **Core Payload (`artifacts/core/`, `01`–`07`):** Defines the canonical load index (`01`), full recovery bundle (`02`), verification bootstrap (`03`), establishment baseline (`04`), operational checkpoint (`05`), continuation record (`06`), and exploration charter (`07`).
+- **Governance & Drift Controls (`artifacts/governance/`, `08`–`09`):** Defines interpretation boundaries and context hygiene (`08`) alongside explicit version-drift safeguards (`09`).
+- **Historical Provenance Note:** References to **`JOE`** and **`AURELIUS`** in the canonical continuation record are preserved verbatim as historical provenance markers, **not** as claims about the identity of any current human user or AI instance running the protocol.
+- **Legacy Archive:** Earlier legacy iterations are intentionally excluded from this active Universal release to prevent version-drift contamination.
 
 ---
 
 ## Testing Status & Known Unresolved Discrepancy
 
-* **Testing Disclosure:** The founder has conducted fresh-recovery tests, audits, and cross-model evaluations across five model families (**GPT, DeepSeek, Claude, Gemini, Copilot**), alongside an earlier October 11 same-model baseline test (`LIMITED`). **No independent external audit has been performed to date.** See [`docs/TESTING_AND_VALIDATION.md`](docs/TESTING_AND_VALIDATION.md) for the full breakdown.
-* **Known Unresolved Issue (`03-UNIVERSAL BOOTSTRAP v3.3k.txt`):** `target_status` declares three values (`READY|LIMITED|RESTORED_WITH_CONFLICTS`), while `status_criteria` defines five (`READY`, `ACTIVE`, `LIMITED`, `RESTORED_WITH_CONFLICTS`, `FAILED`). Reconciliation is explicitly deferred to a cross-artifact audit and remains unresolved in this release.
-* **Integrity Check:** Every canonical artifact and prompt file is hashed verbatim in [`SHA256SUMS.txt`](SHA256SUMS.txt).
+- **Testing Disclosure:** The founder has conducted fresh-recovery tests, audits, and cross-model evaluations across five model families (**GPT, DeepSeek, Claude, Gemini, Copilot**), alongside an earlier October 11 same-model baseline test (`LIMITED`). **No independent external audit has been performed to date.** See [`docs/TESTING_AND_VALIDATION.md`](docs/TESTING_AND_VALIDATION.md) for the full breakdown.
+- **Known Unresolved Issue (`03-UNIVERSAL BOOTSTRAP v3.3k.txt`):** `target_status` declares three values (`READY|LIMITED|RESTORED_WITH_CONFLICTS`), while `status_criteria` defines five (`READY`, `ACTIVE`, `LIMITED`, `RESTORED_WITH_CONFLICTS`, `FAILED`). Reconciliation is explicitly deferred to a cross-artifact audit and remains unresolved in this release.
+- **Integrity Check:** Every canonical artifact and prompt file is hashed verbatim in [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
 ---
 
@@ -106,4 +127,4 @@ Please use **Discussions** for architectural critiques, fresh-recovery test repo
 ## License
 
 This repository is licensed under the **[Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE)**.
-Attribution: **Joe (THiiiRD)**.
+Attribution: **Joseph B. Tufano (`THiiiRD-v1`)**.
