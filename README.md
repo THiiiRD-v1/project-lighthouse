@@ -7,8 +7,8 @@
 [![Prompts](https://img.shields.io/badge/Guided%20Prompts-2%20Pathways%20%2B%20Continuation-059669.svg)](#quick-start-trying-lighthouse-on-your-ai-platform)
 [![Integrity](https://img.shields.io/badge/Integrity-SHA--256%20Verified-64748b.svg)](SHA256SUMS.txt)
 [![Sibling Runtime](https://img.shields.io/badge/Runtime-Oneiros%20Loom%20v5.6.7-7c3aed.svg)](https://github.com/THiiiRD-v1/oneiros-loom)
-[![Paper 1](https://img.shields.io/badge/Paper%201-Steering%20Atlas-0ea5e9.svg)](https://doi.org/10.5281/zenodo.24988415)
-[![Paper 2](https://img.shields.io/badge/Paper%202-Project%20Rosetta-0ea5e9.svg)](https://doi.org/10.5281/zenodo.25105747)
+[![Paper 1](https://img.shields.io/badge/Paper%201-Oneiros%20Atlas-0ea5e9.svg)](https://doi.org/10.5281/zenodo.24988414)
+[![Paper 2](https://img.shields.io/badge/Paper%202-Oneiros%20Rosetta-0ea5e9.svg)](https://doi.org/10.5281/zenodo.25105746)
 
 > **Joseph B. Tufano** (`THiiiRD-v1`) · Independent Research — Plain-Text Governance & Human–AI Collaboration Protocol
 
@@ -26,8 +26,8 @@ Project Lighthouse defines the **plain-text governance, agency-boundary, and pro
 |---|---|---|---|
 | **Project Lighthouse** *(this repo)* | Plain-Text Governance Protocol | 9 canonical recovery & drift-control artifacts + guided prompts across mainstream LLM platforms | [Artifacts](artifacts/) · [Prompts](prompts/) · [Validation](docs/TESTING_AND_VALIDATION.md) |
 | **The Oneiros Loom** | Open-Weight PyTorch Runtime (`v5.6.7`) | Live intermediate-layer telemetry, Mode C activation steering, 3-tier NREM memory & air-gapped REM cycles | [Repo](https://github.com/THiiiRD-v1/oneiros-loom) · [Discussions](https://github.com/THiiiRD-v1/oneiros-loom/discussions) |
-| **Paper 1 — Oneiros Steering Atlas** | Single-Model Mechanistic Study | 31 checkpoints · 10 paradigms (`0.6B–14B`): semantic-radius invariance, Token-0 sinks & subspace inversion | [Repo](https://github.com/THiiiRD-v1/oneiros-steering-atlas) · [PDF](https://github.com/THiiiRD-v1/oneiros-steering-atlas/blob/main/paper/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24988415) |
-| **Paper 2 — Project Rosetta** | Cross-Architecture Steering Study | 7 checkpoints · 5 paradigms (`2048 ↔ 2560 ↔ 4096`): linear transfer, receiver law, Hamming(7,4) latent channels & collapse readout | [Repo](https://github.com/THiiiRD-v1/oneiros-rosetta) · [PDF](https://github.com/THiiiRD-v1/oneiros-rosetta/blob/main/paper/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25105747) |
+| **Paper 1 — Oneiros Atlas** | Single-Model Mechanistic Study | 31 checkpoints · 10 paradigms (`0.6B–14B`): semantic-radius invariance, Token-0 sinks & subspace inversion | [Repo](https://github.com/THiiiRD-v1/oneiros-steering-atlas) · [PDF](https://github.com/THiiiRD-v1/oneiros-steering-atlas/blob/main/paper/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.24988414) |
+| **Paper 2 — Oneiros Rosetta** | Cross-Architecture Steering Study | 7 checkpoints · 5 paradigms (`2048 ↔ 2560 ↔ 4096`): linear transfer, receiver law, Hamming(7,4) latent channels & collapse readout | [Repo](https://github.com/THiiiRD-v1/oneiros-rosetta) · [PDF](https://github.com/THiiiRD-v1/oneiros-rosetta/blob/main/paper/paper.pdf) · [DOI](https://doi.org/10.5281/zenodo.25105746) |
 
 ---
 
