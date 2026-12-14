@@ -19,7 +19,7 @@
 
 ---
 
-## The Oneiros Research Ecosystem
+## Within The Oneiros Research Ecosystem
 
 Project Lighthouse defines the **plain-text governance, agency-boundary, and provenance principles** that informed the Gatekeeper and memory-hygiene architecture of our open-weight PyTorch harness and mechanistic interpretability studies:
 
