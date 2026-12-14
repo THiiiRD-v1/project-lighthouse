@@ -9,6 +9,7 @@
 [![Sibling Runtime](https://img.shields.io/badge/Runtime-Oneiros%20Loom%20v5.6.7-7c3aed.svg)](https://github.com/THiiiRD-v1/oneiros-loom)
 [![Paper 1](https://img.shields.io/badge/Paper%201-Oneiros%20Atlas-0ea5e9.svg)](https://doi.org/10.5281/zenodo.24988414)
 [![Paper 2](https://img.shields.io/badge/Paper%202-Oneiros%20Rosetta-0ea5e9.svg)](https://doi.org/10.5281/zenodo.25105746)
+[![Distributed Authorship](https://img.shields.io/badge/Methodology-Distributed%20Authorship-6366f1.svg)](https://doi.org/10.5281/zenodo.25142369)
 
 > **Joseph B. Tufano** (`THiiiRD-v1`) · Independent Research — Plain-Text Governance & Human–AI Collaboration Protocol
 
